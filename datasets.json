@@ -1,0 +1,44 @@
+[
+ {
+  "name": "PhishTank Verified Phishing URLs",
+  "records": "~50,000+ verified phishing URLs",
+  "source": "phishtank.org",
+  "url": "https://phishtank.org",
+  "description": "Community-verified phishing URL feed used for URL classifier training and blacklist checks."
+ },
+ {
+  "name": "OpenPhish Feed Samples",
+  "records": "Thousands of active phishing URLs",
+  "source": "openphish.com",
+  "url": "https://openphish.com",
+  "description": "Continuously updated phishing URL intelligence used for evaluation and domain reputation signals."
+ },
+ {
+  "name": "UCI SMS Spam Collection",
+  "records": "5,574 labelled SMS messages",
+  "source": "archive.ics.uci.edu",
+  "url": "https://archive.ics.uci.edu/dataset/228/sms+spam+collection",
+  "description": "Labelled ham/spam SMS corpus used to train the message text classifier."
+ },
+ {
+  "name": "Nazario Phishing Corpus",
+  "records": "~4,500 phishing emails",
+  "source": "nazario.eu",
+  "url": "https://nazariomonitor.com",
+  "description": "Public phishing email corpus used for email-body phrase and pattern detection."
+ },
+ {
+  "name": "Tranco Top Domains (benign sample)",
+  "records": "Top 10,000 legitimate domains",
+  "source": "tranco-list.eu",
+  "url": "https://tranco-list.eu",
+  "description": "Benign domain sample for balancing the URL dataset and reducing false positives."
+ },
+ {
+  "name": "Custom Scam Message Set (regional)",
+  "records": "~1,200 labelled safe/scam messages",
+  "source": "Team Integrity (curated)",
+  "url": "#",
+  "description": "Small hand-labelled set of Indian regional scam SMS (UPI/KYC/lottery patterns) for evaluation of regional scam cues."
+ }
+]

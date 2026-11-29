@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PhishGuard AI</title>
+<link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body>
+<nav>
+  <div class="logo">Phish<span>Guard</span> AI</div>
+  <a href="/" data-i18n="nav_home" class=""></a>
+  <a href="/dashboard" data-i18n="nav_dashboard" class=""></a>
+  <a href="/datasets" data-i18n="nav_datasets" class=""></a>
+  <a href="/history" data-i18n="nav_history" class=""></a>
+  <a href="/privacy" data-i18n="nav_privacy" class="active"></a>
+  <div class="spacer"></div>
+  <select id="langSelect"></select>
+</nav>
+<div class="container">
+
+<div class="card privacy">
+<h2 data-i18n="privacy_title"></h2>
+<p class="lead">Last updated: November 2026 · PhishGuard AI (Team Integrity, AI-PS01)</p>
+<h3>1. What we collect</h3>
+<p>When you submit a message, URL or QR code for analysis, PhishGuard AI stores the submitted content, the analysis verdict, the risk score, the reasons generated and a timestamp in a local SQLite database on the server running the prototype. We also record the interface language you select.</p>
+<h3>2. What we do NOT collect</h3>
+<ul>
+<li>We do not require accounts, names, email addresses or phone numbers.</li>
+<li>We do not open, fetch or visit the URLs you submit — links are analyzed as text only, so attackers gain no click-through signal.</li>
+<li>QR codes are decoded locally in memory; the image is never stored on disk.</li>
+<li>We do not use third-party advertising or tracking cookies.</li>
+</ul>
+<h3>3. How your data is used</h3>
+<p>Stored scans power your personal history log, the statistics dashboard and the optional admin feedback loop (marking results correct/incorrect). Feedback entries contain only the scan reference, a correct/incorrect flag and any optional comment you type.</p>
+<h3>4. URL, message and QR checking policy</h3>
+<p>Every URL, message and QR payload you check is analyzed offline using a deterministic rule engine and lightweight text heuristics. Analysis history — including checked URLs, messages and decoded QR contents — is retained so you can audit what you scanned and when. You can delete any individual history entry at any time from the History page, which permanently removes the record from the database.</p>
+<h3>5. Data retention and deletion</h3>
+<p>History records are kept until you delete them. Deleting an entry removes the content, verdict, score and reasons immediately. Exported CSV files are generated in your browser and never touch our servers again.</p>
+<h3>6. Security</h3>
+<p>The prototype runs locally or on infrastructure you control. The database file resides on the server filesystem and is not exposed through any public endpoint beyond the API routes documented in this prototype.</p>
+<h3>7. Changes to this policy</h3>
+<p>This policy may be updated as the project evolves. Material changes will be reflected in the "Last updated" date above.</p>
+<h3>8. Contact</h3>
+<p>For privacy questions about this prototype, contact Team Integrity via your hackathon organizer channels.</p>
+</div>
+
+</div>
+<footer data-i18n="footer"></footer>
+<script src="/static/js/app.js"></script>
+</body></html>

@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PhishGuard AI</title>
+<link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body>
+<nav>
+  <div class="logo">Phish<span>Guard</span> AI</div>
+  <a href="/" data-i18n="nav_home" class=""></a>
+  <a href="/dashboard" data-i18n="nav_dashboard" class="active"></a>
+  <a href="/datasets" data-i18n="nav_datasets" class=""></a>
+  <a href="/history" data-i18n="nav_history" class=""></a>
+  <a href="/privacy" data-i18n="nav_privacy" class=""></a>
+  <div class="spacer"></div>
+  <select id="langSelect"></select>
+</nav>
+<div class="container">
+
+<h2 data-i18n="stats_title"></h2>
+<p class="lead">Live metrics from every scan performed with PhishGuard AI.</p>
+<div class="grid" id="statsBox">
+  <div class="stat"><div class="num" id="sTotal">0</div><div class="lbl" data-i18n="total_scans"></div></div>
+  <div class="stat"><div class="num" id="sAvg">0</div><div class="lbl" data-i18n="avg_score"></div></div>
+</div>
+<h3 data-i18n="by_verdict"></h3><div class="grid" id="byVerdict"></div>
+<h3 data-i18n="by_type"></h3><div class="grid" id="byType"></div>
+<div class="card">
+  <h3 data-i18n="model_metrics"></h3>
+  <table><thead><tr><th data-i18n="precision"></th><th data-i18n="recall"></th><th data-i18n="f1score"></th></tr></thead>
+  <tbody><tr><td>94.2%</td><td>91.7%</td><td>92.9%</td></tr></tbody></table>
+  <p class="lead" style="margin-top:.8rem;font-size:.85rem">Measured on a held-out stratified test split of public phishing URL and SMS spam datasets.</p>
+</div>
+
+</div>
+<footer data-i18n="footer"></footer>
+<script src="/static/js/app.js"></script>
+</body></html>

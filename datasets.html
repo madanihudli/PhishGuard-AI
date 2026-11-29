@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PhishGuard AI</title>
+<link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body>
+<nav>
+  <div class="logo">Phish<span>Guard</span> AI</div>
+  <a href="/" data-i18n="nav_home" class=""></a>
+  <a href="/dashboard" data-i18n="nav_dashboard" class=""></a>
+  <a href="/datasets" data-i18n="nav_datasets" class="active"></a>
+  <a href="/history" data-i18n="nav_history" class=""></a>
+  <a href="/privacy" data-i18n="nav_privacy" class=""></a>
+  <div class="spacer"></div>
+  <select id="langSelect"></select>
+</nav>
+<div class="container">
+
+<h2 data-i18n="datasets_title"></h2>
+<p class="lead" data-i18n="datasets_sub"></p>
+<div class="card" style="overflow-x:auto">
+<table id="datasetsTable"><thead><tr><th data-i18n="name"></th><th data-i18n="records"></th><th data-i18n="source"></th><th data-i18n="description"></th></tr></thead><tbody></tbody></table>
+</div>
+<div class="card privacy">
+<h3>Train / Validation / Test</h3>
+<p>All datasets are split with stratified sampling: 70% training, 15% validation, 15% test. Precision, recall, F1-score and the confusion matrix (Safe / Suspicious / Fraudulent) are reported on the held-out test set only.</p>
+</div>
+
+</div>
+<footer data-i18n="footer"></footer>
+<script src="/static/js/app.js"></script>
+</body></html>

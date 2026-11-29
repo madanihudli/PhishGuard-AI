@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PhishGuard AI</title>
+<link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body>
+<nav>
+  <div class="logo">Phish<span>Guard</span> AI</div>
+  <a href="/" data-i18n="nav_home" class="active"></a>
+  <a href="/dashboard" data-i18n="nav_dashboard" class=""></a>
+  <a href="/datasets" data-i18n="nav_datasets" class=""></a>
+  <a href="/history" data-i18n="nav_history" class=""></a>
+  <a href="/privacy" data-i18n="nav_privacy" class=""></a>
+  <div class="spacer"></div>
+  <select id="langSelect"></select>
+</nav>
+<div class="container">
+
+<div class="hero">
+  <h1 data-i18n="hero_title"></h1>
+  <p data-i18n="hero_sub"></p>
+</div>
+<div class="card">
+  <div class="tabs">
+    <button class="tab active" data-tab="message" data-i18n="tab_message"></button>
+    <button class="tab" data-tab="url" data-i18n="tab_url"></button>
+    <button class="tab" data-tab="qr" data-i18n="tab_qr"></button>
+  </div>
+  <textarea id="inputText" data-i18n-ph="ph_message"></textarea>
+  <button class="btn" id="analyzeBtn" data-i18n="analyze"></button>
+</div>
+<div class="card" id="qrCard" style="display:none">
+  <h3 data-i18n="upload_qr"></h3>
+  <p class="lead" data-i18n="qr_hint"></p>
+  <input type="file" id="qrFile" accept="image/*">
+  <button class="btn" id="qrBtn" data-i18n="scan_qr"></button>
+  <div id="qrResult"></div>
+</div>
+<div class="card result" id="result">
+  <h2 data-i18n="result"></h2>
+  <p style="margin-top:.8rem"><span class="verdict-badge" id="verdictBadge"></span>
+     <b style="margin-left:1rem" id="scoreNum"></b></p>
+  <div class="scorebar"><div id="scoreFill" style="width:0%"></div></div>
+  <h3 data-i18n="reasons"></h3>
+  <ul class="reasons" id="reasonList"></ul>
+  <div id="highlightBox" style="display:none"></div>
+  <div class="feedback" id="feedback">
+    <span data-i18n="feedback_q"></span>
+    <button class="btn green" style="margin:0;padding:.45rem 1rem" onclick="sendFeedback(true)" data-i18n="yes"></button>
+    <button class="btn ghost" style="margin:0;padding:.45rem 1rem" onclick="sendFeedback(false)" data-i18n="no"></button>
+    <span id="fbMsg" style="color:var(--accent2)"></span>
+  </div>
+</div>
+<div class="features">
+  <div class="feature"><h3 data-i18n="f1"></h3><p>Suspicious phrase detection, URL domain reputation, sender pattern checks and homoglyph redirect analysis combined in one pipeline.</p></div>
+  <div class="feature"><h3 data-i18n="f2"></h3><p>Transparent 0–100 score with the top contributing features shown in plain language — never a black box.</p></div>
+  <div class="feature"><h3 data-i18n="f3"></h3><p>Analyze SMS, email text, raw links and QR codes in a single unified workflow.</p></div>
+  <div class="feature"><h3 data-i18n="f4"></h3><p>Local rule engine and models keep your data private with minimal external API calls.</p></div>
+</div>
+
+</div>
+<footer data-i18n="footer"></footer>
+<script src="/static/js/app.js"></script>
+</body></html>
